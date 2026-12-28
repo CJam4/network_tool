@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+nettool_results/
+.workbuddy/
+*.zip
+*.miora

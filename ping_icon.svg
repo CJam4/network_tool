@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 24 24">
+  <title>Ping 探测图标</title>
+  <rect width="24" height="24" fill="#FFFFFF"/>
+  <circle cx="12" cy="12" r="2.04" fill="#1D4ED8"/>
+  <g fill="none" stroke="#1D4ED8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7.927 7.927 A 5.76 5.76 0 0 0 7.927 16.073"/>
+    <path d="M16.073 7.927 A 5.76 5.76 0 0 1 16.073 16.073"/>
+    <path d="M5.721 5.721 A 8.88 8.88 0 0 0 5.721 18.279"/>
+    <path d="M18.279 5.721 A 8.88 8.88 0 0 1 18.279 18.279"/>
+  </g>
+</svg>
